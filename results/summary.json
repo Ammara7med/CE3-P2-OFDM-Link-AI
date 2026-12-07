@@ -1,0 +1,74 @@
+{
+  "seed": 20261207,
+  "nfft": 128,
+  "active_subcarriers": 72,
+  "cp_samples": 16,
+  "papr_99th_percentile_db": {
+    "CP-OFDM": 9.51853568575691,
+    "DFT-s-OFDM": 6.736098235232308
+  },
+  "d3_low_speed_example": {
+    "mu": 0,
+    "scs_khz": 15.0,
+    "speed_kmh": 3.0,
+    "fd_hz": 77.83162221290215,
+    "coherence_time_ms": 5.4348089885999995,
+    "symbol_time_us": 66.66666666666667,
+    "coherence_bandwidth_khz": 666.6666666666666,
+    "illustrative_cp_us": 4.7,
+    "cp_samples": 9,
+    "channel_memory_samples": 5,
+    "phase_noise_linewidth_hz": 1000,
+    "snr_db": 20,
+    "ber": 0.001936026936026936,
+    "symbols_per_coherence_time": 81.522134829
+  },
+  "d3_high_speed_mu3_example": {
+    "mu": 3,
+    "scs_khz": 120.0,
+    "speed_kmh": 120.00000000000001,
+    "fd_hz": 3113.264888516086,
+    "coherence_time_ms": 0.135870224715,
+    "symbol_time_us": 8.333333333333334,
+    "coherence_bandwidth_khz": 666.6666666666666,
+    "illustrative_cp_us": 0.5875,
+    "cp_samples": 9,
+    "channel_memory_samples": 40,
+    "phase_noise_linewidth_hz": 1000,
+    "snr_db": 20,
+    "ber": 8.417508417508418e-05,
+    "symbols_per_coherence_time": 16.304426965799998
+  },
+  "d3_recommended_scs_at_120_kmh_khz": 120.0,
+  "cp_isi": [
+    {
+      "cp_samples": 2,
+      "channel_memory_samples": 12,
+      "echo_delay_samples": 12,
+      "snr_db": 18,
+      "ber": 0.021643518518518517
+    },
+    {
+      "cp_samples": 8,
+      "channel_memory_samples": 12,
+      "echo_delay_samples": 12,
+      "snr_db": 18,
+      "ber": 0.012013888888888888
+    },
+    {
+      "cp_samples": 16,
+      "channel_memory_samples": 12,
+      "echo_delay_samples": 12,
+      "snr_db": 18,
+      "ber": 0.004814814814814815
+    },
+    {
+      "cp_samples": 40,
+      "channel_memory_samples": 12,
+      "echo_delay_samples": 12,
+      "snr_db": 18,
+      "ber": 0.004421296296296296
+    }
+  ],
+  "channel_profile_note": "TDL normalized delays and powers follow 3GPP TR 38.901 tables"
+}
