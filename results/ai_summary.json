@@ -1,0 +1,23 @@
+{
+  "network": "3-layer 2D CNN, 3 input channels -> 2 output channels",
+  "parameters": 19458,
+  "train_profiles": [
+    "TDL-A",
+    "TDL-C"
+  ],
+  "test_profiles": [
+    "TDL-B",
+    "TDL-D"
+  ],
+  "epochs": 12,
+  "train_count": 1000,
+  "test_count": 320,
+  "device": "cpu",
+  "mean_mse_cnn": 0.1309933925509162,
+  "mean_mse_ls": 0.13240303473229878,
+  "mean_mse_lmmse": 0.03321775020536051,
+  "mean_ber_cnn": 0.0018497850529100527,
+  "mean_ber_ls": 0.0021040013227513225,
+  "mean_ber_lmmse": 0.0015335648148148146,
+  "training_loss_last": 0.09056252101436257
+}
